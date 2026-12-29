@@ -1,0 +1,16 @@
+
+@font-face{font-family:Outfit;src:url(outfit.ttf)}@font-face{font-family:DM;src:url(dm_sans.ttf)}
+*{box-sizing:border-box}body{margin:auto;background:#fffaf3;color:#151410;font:500 18px/1.55 DM,sans-serif}
+header,main,footer{margin:auto;width:min(1100px,90%)}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+header,footer{padding:28px 0}a{color:inherit;text-underline-offset:4px;overflow-wrap:anywhere}
+header a{text-decoration:none;font-weight:750;font-size:16px}header a:hover{text-decoration:underline}
+.logo{font:900 26px Outfit}.logo:before{content:'14';display:inline-block;border-radius:50%;background:#ffcf32;padding:7px 10px;margin-right:8px;transform:rotate(-9deg)}
+section{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;background:#ffcf32;border-radius:34px;padding:5%;gap:4%}
+h1,h2{font-family:Outfit;line-height:1.04;letter-spacing:-.035em;font-weight:900;margin:.35em 0}
+h1{font-size:clamp(38px,5.4vw,74px)}h2{font-size:29px;margin-top:1em}
+img{width:100%}strong{font-weight:850}small{font:800 13px DM;letter-spacing:.1em;text-transform:uppercase}
+.pill{display:inline-block;background:#151410;color:#fffaf3;border-radius:40px;padding:14px 22px;text-decoration:none;font-weight:800;margin-top:8px}
+aside{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;padding:18px 2% 34px}
+article{max-width:735px;margin:32px auto 78px}footer{border-top:1px solid #c8c0b4;font-size:15px}
+@media(max-width:740px){section,aside{display:block}section{padding:8%}img{display:block;width:84%;margin:22px auto 0}header{padding:20px 0}nav{gap:14px}body{font-size:16px}}
